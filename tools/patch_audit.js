@@ -9,7 +9,7 @@ const [OLD, NEW, REF_ARG] = process.argv.slice(2);
 const dbVersion = (rev) => (/"version": "([^"]+)"/.exec(execSync(`git show ${rev}:data/db.json`, { cwd: ROOT, maxBuffer: 1 << 30 }).toString().slice(0, 200)) || [])[1];
 function refOf(version) { // the newest commit whose data/db.json is that version
   for (const h of execSync("git log --format=%H -- data/db.json", { cwd: ROOT }).toString().split("\n").filter(Boolean)) if (dbVersion(h) === version) return h;
-  throw new Error("no commit has data/db.json at v" + version);
+  return null; // the public history starts at 0.2.15: older versions are only in the private bundle
 }
 const TABLES = ["SKILLS", "ITEMS", "CARDS", "PACTS", "RECIPES", "PETS", "SETS", "EVOLUTIONS", "SKILL_SCALE", "LEGEND_POWERS", "SKILL_POWERS", "CLASSES", "ALTARS", "TITLES"];
 const TEXT_FIELDS = new Set(["desc", "name", "color", "sound", "icon"]); // text is what gets checked, not a change to list
@@ -104,7 +104,9 @@ function report(changes, fns, texts) {
 function main() {
   if (!OLD || !NEW) { console.log("usage: node tools/patch_audit.js <old version> <new version> [git ref with the old data/db.json]"); process.exit(2); }
   const db = JSON.parse(fs.readFileSync(path.join(ROOT, "data/db.json"), "utf8"));
-  const REF = REF_ARG || refOf(OLD), oldDb = JSON.parse(execSync(`git show ${REF}:data/db.json`, { cwd: ROOT, maxBuffer: 1 << 30 }).toString());
+  const REF = REF_ARG || refOf(OLD);
+  if (!REF) { console.log(`skipped: no commit has data/db.json at v${OLD} (pass a git ref with it as the 3rd argument)`); return; }
+  const oldDb = JSON.parse(execSync(`git show ${REF}:data/db.json`, { cwd: ROOT, maxBuffer: 1 << 30 }).toString());
   if (oldDb.version !== OLD) console.log(`note: ${REF}:data/db.json is v${oldDb.version}, not ${OLD}`);
   const changes = dataChanges(oldDb, db), fns = changedFunctions(), { md, stale } = report(changes, fns, corpus());
   fs.mkdirSync(path.join(ROOT, "tools/out"), { recursive: true });
