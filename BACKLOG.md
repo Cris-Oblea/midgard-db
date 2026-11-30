@@ -58,8 +58,11 @@ mobile (390 px) screenshots before and after. Duplicated information keeps one c
   dictionary lists where the game reads a key); data/consts, data/stat_refs.json and data/en.json untracked (extracted from
   the game, rebuilt by the pipeline); no personal paths or names; root index.html forwards to builder/ with the hash, .nojekyll;
   checked over http from the repo root (Pages layout), desktop and 390 px.
-- [ ] 7.7 Public: history squashed into one commit (full history kept in a local bundle), repo public, GitHub Pages on main,
+- [x] 7.7 Public: history squashed into one commit (full history kept in a local bundle), repo public, GitHub Pages on main,
   the public link checked on desktop and mobile.
+  Done 2026-11-30: full history in a local bundle (outside the repo); the repo was deleted and created again public with one
+  commit (no old objects left on GitHub); Pages on main, https://cris-oblea.github.io/midgard-db/ checked: root, builder,
+  relations.js, a library hash link, desktop and narrow.
 
 ## 6. Complete and code-true (the user, 2026-11-30; now, in this order)
 
