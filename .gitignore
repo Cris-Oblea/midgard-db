@@ -1,0 +1,28 @@
+# Whitelist: only the project's own work is versioned. The game's decompiled code (src/: scripts, locales,
+# midgard.dll and its Ghidra output) never goes in, and neither does anything generated per machine.
+/*
+!/.gitignore
+!/.gitattributes
+!/.claude/
+!/README.md
+!/CLAUDE.md
+!/STATUS.md
+!/BACKLOG.md
+!/package.json
+!/package-lock.json
+!/eslint.config.mjs
+!/ruff.toml
+!/pyrightconfig.json
+!/builder/
+!/data/
+!/docs/
+!/tools/
+!/index.html
+!/.nojekyll
+# extracted from the game files by tools/extract.py and stat_refs.py (game text, constants, code lines): local only, like src/
+/data/consts/
+/data/en.json
+/data/stat_refs.json
+/tools/out/
+__pycache__/
+*.pyc

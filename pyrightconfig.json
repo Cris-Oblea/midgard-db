@@ -1,0 +1,8 @@
+// The Python type check, part of the gate. The scripts import each other from tools/.
+{
+  "include": ["tools"],
+  "exclude": ["src", "node_modules", "data"],
+  "executionEnvironments": [{"root": "tools", "extraPaths": ["tools"]}],
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "standard"
+}

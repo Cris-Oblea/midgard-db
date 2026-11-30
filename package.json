@@ -1,0 +1,14 @@
+{
+  "name": "midgard-db",
+  "private": true,
+  "description": "Midgard Survivors database, damage formulas and build planner. The page needs nothing to open; these are only the lint tools the gate runs.",
+  "scripts": {
+    "gate": "node tools/gate.js"
+  },
+  "devDependencies": {
+    "eslint": "10.13.0",
+    "eslint-plugin-sonarjs": "4.2.2",
+    "eslint-plugin-unicorn": "78.0.0",
+    "globals": "17.13.0"
+  }
+}

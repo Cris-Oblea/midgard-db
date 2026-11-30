@@ -1,0 +1,214 @@
+{
+ "aegis": [
+  "core/main.gd:16173",
+  "core/main.gd:16198"
+ ],
+ "aspersio": [
+  "core/main.gd:7834",
+  "core/main.gd:7839",
+  "core/main.gd:7874",
+  "core/main.gd:7878"
+ ],
+ "aura_blade": [
+  "core/lord_knight.gd:99"
+ ],
+ "auto_counter": [
+  "core/main.gd:8057"
+ ],
+ "basic": [
+  "core/player.gd:3419",
+  "core/player.gd:3461",
+  "core/player.gd:3723",
+  "core/player.gd:3728",
+  "core/player.gd:3809",
+  "core/player.gd:3844"
+ ],
+ "combo_finish": [
+  "core/main.gd:8407",
+  "core/main.gd:8423",
+  "core/main.gd:8427"
+ ],
+ "dissonance_x": [
+  "core/encore.gd:209",
+  "core/encore.gd:248"
+ ],
+ "dragon_tail": [
+  "core/rebel.gd:128",
+  "core/rebel.gd:137"
+ ],
+ "esma": [
+  "core/soul_linker.gd:654",
+  "core/soul_linker.gd:656"
+ ],
+ "forge_blast": [
+  "core/main.gd:11678"
+ ],
+ "gospel": [
+  "core/player.gd:5520",
+  "core/player.gd:5523"
+ ],
+ "grand_cross": [
+  "core/paladin.gd:226",
+  "core/paladin.gd:233"
+ ],
+ "grasshopper": [
+  "core/player.gd:5209"
+ ],
+ "homun_combo": [
+  "core/homun_combo.gd:207",
+  "core/homun_combo.gd:212",
+  "core/homun_combo.gd:222"
+ ],
+ "ka_kaite": [
+  "core/soul_linker.gd:326",
+  "core/soul_linker.gd:330"
+ ],
+ "kafra_star": [
+  "core/kafra_walk.gd:309"
+ ],
+ "kaite_wave": [
+  "core/soul_linker.gd:394"
+ ],
+ "kaizel": [
+  "core/player.gd:5152"
+ ],
+ "lex_aeterna": [
+  "core/main.gd:7199"
+ ],
+ "lg_dance_step": [
+  "core/encore.gd:188"
+ ],
+ "lg_masamune": [
+  "core/player.gd:5293"
+ ],
+ "lg_muramasa": [
+  "core/lord_knight.gd:466"
+ ],
+ "martyrs_reckoning": [
+  "core/paladin.gd:275",
+  "core/paladin.gd:279"
+ ],
+ "mirror_image_x": [
+  "core/main.gd:7671"
+ ],
+ "molten_metal": [
+  "core/forge.gd:291"
+ ],
+ "nine_tail": [
+  "core/main.gd:16155",
+  "core/player.gd:5231"
+ ],
+ "parrying": [
+  "core/lord_knight.gd:434"
+ ],
+ "poison": [
+  "core/dots.gd:44",
+  "core/main.gd:22131",
+  "core/player.gd:3839"
+ ],
+ "prop": [
+  "core/main.gd:16070"
+ ],
+ "pushcart": [
+  "core/player.gd:3038"
+ ],
+ "reflect_shield": [
+  "core/paladin.gd:157",
+  "core/paladin.gd:159",
+  "core/player.gd:4620",
+  "core/player.gd:4622"
+ ],
+ "soul_chain": [
+  "core/soul_linker.gd:482"
+ ],
+ "spirit_of_sea": [
+  "core/doram.gd:532"
+ ],
+ "status_combo": [
+  "core/main.gd:7201"
+ ],
+ "toy_abyss_rain": [
+  "core/hell_late.gd:1288",
+  "core/hell_late.gd:1295"
+ ],
+ "toy_rift": [
+  "core/hell_late.gd:1315",
+  "core/hell_late.gd:1319"
+ ],
+ "two_hand_mastery": [
+  "core/lord_knight.gd:555"
+ ],
+ "u_bishop": [
+  "core/uniques.gd:687",
+  "core/uniques.gd:695"
+ ],
+ "u_bone": [
+  "core/uniques.gd:476",
+  "core/uniques.gd:505"
+ ],
+ "u_bulwark": [
+  "core/uniques.gd:2029",
+  "core/uniques.gd:2040"
+ ],
+ "u_coma": [
+  "core/main.gd:7195"
+ ],
+ "u_excalibur": [
+  "core/uniques.gd:2856"
+ ],
+ "u_flies": [
+  "core/uniques.gd:1409",
+  "core/uniques.gd:1424",
+  "core/uniques.gd:1559",
+  "core/uniques.gd:1565"
+ ],
+ "u_goldbug": [
+  "core/uniques.gd:578",
+  "core/uniques.gd:581"
+ ],
+ "u_maya": [
+  "core/uniques.gd:791"
+ ],
+ "u_moon": [
+  "core/uniques.gd:78"
+ ],
+ "u_overload": [
+  "core/uniques.gd:2276"
+ ],
+ "u_owl": [
+  "core/uniques.gd:3817"
+ ],
+ "u_quake": [
+  "core/uniques.gd:248",
+  "core/uniques.gd:254"
+ ],
+ "u_queen": [
+  "core/uniques.gd:3944",
+  "core/uniques.gd:3956"
+ ],
+ "u_rail": [
+  "core/uniques.gd:268"
+ ],
+ "u_shatter": [
+  "core/main.gd:7719",
+  "core/main.gd:7724",
+  "core/main.gd:7730"
+ ],
+ "u_sonic": [
+  "core/uniques.gd:3673",
+  "core/uniques.gd:3683",
+  "core/uniques.gd:3694"
+ ],
+ "wiz_combo": [
+  "core/main.gd:11233",
+  "core/main.gd:11243",
+  "core/main.gd:11284",
+  "core/main.gd:11296",
+  "core/main.gd:11310",
+  "core/main.gd:11319",
+  "core/main.gd:11332"
+ ],
+ "yggdrasil": [
+  "core/player.gd:4925"
+ ]
+}
